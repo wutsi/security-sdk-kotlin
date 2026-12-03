@@ -16,7 +16,7 @@
 
         <feign.version>13.19</feign.version>
         <javax-validation.version>2.0.1.Final</javax-validation.version>
-        <kotlin.version>2.4.21</kotlin.version>
+        <kotlin.version>2.5.0</kotlin.version>
     </properties>
 
     <dependencies>
